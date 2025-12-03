@@ -1,0 +1,22 @@
+# env files
+.env
+
+# Node modules
+node_modules/
+
+# Logs
+logs/
+
+# envirnonment directories
+*-env/
+
+# audio files
+*.mp3
+*.wav
+*.flac
+*.aac
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
